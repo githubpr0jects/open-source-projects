@@ -1012,7 +1012,7 @@ export default function PostPageClient({ postDetails: initialPostDetails, params
                 <a 
                   href={sponsorLinkFrom(selectedSponsor.link, params.id)}
                   target="_blank"
-                  rel="noopener noreferrer"
+                  rel="noopener"
                   className="sponsor-banner-link"
                 >
                   {selectedSponsor.name}: {selectedSponsor.tagline}
@@ -1021,7 +1021,7 @@ export default function PostPageClient({ postDetails: initialPostDetails, params
               <a 
                 href={sponsorLinkFrom(selectedSponsor.link, params.id)}
                 target="_blank"
-                rel="noopener noreferrer"
+                rel="noopener"
                 className="sponsor-banner-cta"
               >
                 <span className="cta-text">Learn More</span> <i className="fas fa-arrow-right"></i>
@@ -1169,7 +1169,7 @@ export default function PostPageClient({ postDetails: initialPostDetails, params
                       <a 
                         href={mainPost.github_repo + '?utm_source=opensourceprojects.dev&ref=opensourceprojects.dev'} 
                         target="_blank" 
-                        rel="noopener noreferrer"
+                        rel="noopener"
                         className="github-repo-link"
                       >
                         <i className="fab fa-github"></i>
@@ -1213,7 +1213,7 @@ export default function PostPageClient({ postDetails: initialPostDetails, params
                                 <a 
                                   href={sponsorLinkFrom(selectedSponsor.link, params.id)}
                                   target="_blank"
-                                  rel="noopener noreferrer"
+                                  rel="noopener"
                                 >
                                   {selectedSponsor.description}
                                 </a>
@@ -1234,7 +1234,7 @@ export default function PostPageClient({ postDetails: initialPostDetails, params
                               <a 
                                 href={sponsorLinkFrom(selectedSponsor.link, params.id)}
                                 target="_blank"
-                                rel="noopener noreferrer"
+                                rel="noopener"
                                 className="sponsored-cta-primary"
                               >
                                 <span>Visit Sponsor</span>
@@ -1246,7 +1246,7 @@ export default function PostPageClient({ postDetails: initialPostDetails, params
                             <a
                               href={sponsorLinkFrom(selectedSponsor.link, params.id)}
                               target="_blank"
-                              rel="noopener noreferrer"
+                              rel="noopener"
                               className="sponsored-project-media"
                               aria-label={selectedSponsor.description}
                             >

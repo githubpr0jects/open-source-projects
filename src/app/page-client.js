@@ -681,7 +681,7 @@ export function HomePageContent({ initialPosts = null, initialPagination = null 
                           <a
                             href={sponsorLinkFrom(currentSponsor.link, 'home')}
                             target="_blank"
-                            rel="noopener noreferrer"
+                            rel="noopener"
                             className="sponsor-card-image"
                             aria-label={currentSponsor.description}
                           >
@@ -700,7 +700,7 @@ export function HomePageContent({ initialPosts = null, initialPagination = null 
                           <a 
                             href={sponsorLinkFrom(currentSponsor.link, 'home')}
                             target="_blank"
-                            rel="noopener noreferrer"
+                            rel="noopener"
                             style={{textDecoration: 'none', color: 'inherit'}}
                           >
                             {currentSponsor.description}
@@ -714,7 +714,7 @@ export function HomePageContent({ initialPosts = null, initialPagination = null 
                           <a
                             href={sponsorLinkFrom(currentSponsor.link, 'home')}
                             target="_blank"
-                            rel="noopener noreferrer"
+                            rel="noopener"
                             className="repo-link"
                           >
                             <i className="fab fa-github"></i>
@@ -745,7 +745,7 @@ export function HomePageContent({ initialPosts = null, initialPagination = null 
                         <a 
                           href={sponsorLinkFrom(currentSponsor.link, 'home')}
                           target="_blank"
-                          rel="noopener noreferrer"
+                          rel="noopener"
                           className="read-more"
                         >
                           <span>Learn More</span>
@@ -827,7 +827,7 @@ export function HomePageContent({ initialPosts = null, initialPagination = null 
                           <a
                             href={post.github_repo}
                             target="_blank"
-                            rel="noopener noreferrer"
+                            rel="noopener"
                             className="postcard-repo-link"
                           >
                             <span aria-hidden="true">↳</span>

@@ -188,7 +188,7 @@ function SponsorUs() {
                         <a 
                           href={sponsor.link}
                           target="_blank" 
-                          rel="noopener noreferrer"
+                          rel="noopener"
                           className="sponsor-name"
                         >
                           {sponsor.name}
